@@ -1,0 +1,3 @@
+std_msgs/Header header
+ros1_nav_compat_msgs/GoalID goal_id
+ros1_nav_compat_msgs/MoveBaseGoal goal
